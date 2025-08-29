@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>furniture world</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--navbar-->
+<nav class="navbar navbar-expand-lg fixed-top modern-navbar">
+  <div class="container">
+    <a href="index.html" class="navbar-brand d-flex align-items-center">
+      <i class="bi bi-house-heart-fill me-2 brand-icon"></i>
+      <span class="brand-text">Furniture</span>
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">
+            <i class="bi bi-house me-1"></i>Home
+          </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="bi bi-grid-3x3-gap me-1"></i>Categories
+          </a>
+          <ul class="dropdown-menu modern-dropdown">
+            <li><a class="dropdown-item" href="living.html"><i class="bi bi-sofa me-2"></i>Living Room</a></li>
+            <li><a class="dropdown-item" href="bedroom.html"><i class="bi bi-bed me-2"></i>Bedroom</a></li>
+            <li><a class="dropdown-item" href="table.html"><i class="bi bi-table me-2"></i>Dining</a></li>
+            <li><a class="dropdown-item" href="chairs.html"><i class="bi bi-chair me-2"></i>Chairs</a></li>
+            <li><a class="dropdown-item" href="sofas.html"><i class="bi bi-couch me-2"></i>Sofas</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="categeries.html"><i class="bi bi-view-list me-2"></i>All Categories</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">
+            <i class="bi bi-info-circle me-1"></i>About
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">
+            <i class="bi bi-envelope me-1"></i>Contact
+          </a>
+        </li>
+      </ul>
+      
+      <div class="navbar-actions d-flex align-items-center">
+        <div class="search-container me-3">
+          <div class="input-group">
+            <input type="search" class="form-control search-input" placeholder="Search furniture..." aria-label="Search">
+            <button class="btn search-btn" type="button">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div class="action-buttons d-flex">
+          <button class="btn nav-action-btn me-2" data-bs-toggle="tooltip" title="Wishlist">
+            <i class="bi bi-heart"></i>
+            <span class="badge">3</span>
+          </button>
+          <button class="btn nav-action-btn me-2" data-bs-toggle="tooltip" title="Shopping Cart">
+            <i class="bi bi-bag"></i>
+            <span class="badge">2</span>
+          </button>
+          <button class="btn nav-action-btn" data-bs-toggle="tooltip" title="Account">
+            <i class="bi bi-person-circle"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+<!--navbar-->
+<!--Hero Section-->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6">
+                <div class="hero-content">
+                    <h1 class="hero-title">Transform Your Home with Premium Furniture</h1>
+                    <p class="hero-subtitle">Discover our curated collection of modern and classic furniture pieces designed to elevate your living space.</p>
+                    <div class="hero-buttons">
+                        <a href="categeries.html" class="btn btn-primary btn-lg me-3">Shop Now</a>
+                        <a href="about.html" class="btn btn-outline-light btn-lg">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="hero-image">
+                    <img src="image/imgslider2.png" alt="Premium Furniture" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Hero Section End-->
+<!--Featured Categories-->
+<section class="featured-categories py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Shop by Category</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="category-card h-100">
+                    <img src="image/card6.png" class="category-img" alt="Living Room">
+                    <div class="category-overlay">
+                        <h4>Living Room</h4>
+                        <a href="living.html" class="btn btn-light">Explore</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card h-100">
+                    <img src="image/BED.jpg" class="category-img" alt="Bedroom">
+                    <div class="category-overlay">
+                        <h4>Bedroom</h4>
+                        <a href="bedroom.html" class="btn btn-light">Explore</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card h-100">
+                    <img src="image/card7.png" class="category-img" alt="Dining">
+                    <div class="category-overlay">
+                        <h4>Dining</h4>
+                        <a href="table.html" class="btn btn-light">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Featured Categories End-->
+<!--Featured Products-->
+<section class="featured-products py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Featured Products</h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="image/recliner.jpg" alt="Premium Recliner" class="img-fluid">
+                        <div class="product-overlay">
+                            <button class="btn btn-light btn-sm me-2"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-light btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h6 class="product-title">Premium Recliner</h6>
+                        <div class="product-price">
+                            <span class="current-price">₹45,000</span>
+                            <span class="original-price">₹65,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="image/BED.jpg" alt="Modern Bed" class="img-fluid">
+                        <div class="product-overlay">
+                            <button class="btn btn-light btn-sm me-2"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-light btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h6 class="product-title">Modern Bed Frame</h6>
+                        <div class="product-price">
+                            <span class="current-price">₹35,000</span>
+                            <span class="original-price">₹45,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="image/cofee.jpg" alt="Coffee Table" class="img-fluid">
+                        <div class="product-overlay">
+                            <button class="btn btn-light btn-sm me-2"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-light btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h6 class="product-title">Designer Coffee Table</h6>
+                        <div class="product-price">
+                            <span class="current-price">₹18,000</span>
+                            <span class="original-price">₹25,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="image/arm.jpg" alt="Armchair" class="img-fluid">
+                        <div class="product-overlay">
+                            <button class="btn btn-light btn-sm me-2"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-light btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h6 class="product-title">Luxury Armchair</h6>
+                        <div class="product-price">
+                            <span class="current-price">₹28,000</span>
+                            <span class="original-price">₹35,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <a href="categeries.html" class="btn btn-outline-primary btn-lg">View All Products</a>
+        </div>
+    </div>
+</section>
+<!--Featured Products End-->
+
+<!--about-->
+<div class="container my-5">
+    <h1 class="text-center py-3 fw-bold ">About Us</h1>
+    <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+            <div class="card shadow-lg border-0">
+                <img class="card-img-top rounded-4" src="image/about.png" alt="About Furniture">
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="p-4 bg-light rounded-4 shadow-sm">
+                <h4 class="fw-semibold mb-3 text-secondary">Discover Quality & Style</h4>
+                <p class="mb-4" style="font-size: 1.1rem;">
+                    At <span class="fw-bold text-secondary">Furniture</span>, we bring you a curated selection of modern and classic pieces to transform your home. From cozy sofas and elegant dining sets to weather-proof outdoor furniture, our collection suits every taste and lifestyle. Enjoy exceptional craftsmanship, timeless designs, and personalized service for a home you'll love.
+                </p>
+                <button class="btn btn-sm font-bold" onclick="window.location.href='about.html'">
+                    Read more&nbsp;<i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--about-->
+
+<!--Testimonials-->
+<section class="testimonials py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">What Our Customers Say</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="testimonial-card text-center">
+                    <div class="testimonial-avatar mb-3">
+                        <i class="bi bi-person-circle" style="font-size: 4rem; color: #007bff;"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                        <p>"Amazing quality furniture! The delivery was prompt and the customer service was excellent."</p>
+                    </blockquote>
+                    <footer class="blockquote-footer">
+                        <cite title="Source Title">Sarah Johnson</cite>
+                    </footer>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card text-center">
+                    <div class="testimonial-avatar mb-3">
+                        <i class="bi bi-person-circle" style="font-size: 4rem; color: #007bff;"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                        <p>"Love my new sofa set! It's comfortable, stylish, and fits perfectly in my living room."</p>
+                    </blockquote>
+                    <footer class="blockquote-footer">
+                        <cite title="Source Title">Michael Chen</cite>
+                    </footer>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card text-center">
+                    <div class="testimonial-avatar mb-3">
+                        <i class="bi bi-person-circle" style="font-size: 4rem; color: #007bff;"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                        <p>"Great experience shopping here. The staff was helpful and the prices are very reasonable."</p>
+                    </blockquote>
+                    <footer class="blockquote-footer">
+                        <cite title="Source Title">Emily Davis</cite>
+                    </footer>
+                    <div class="rating">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star text-warning"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Testimonials End-->
+<!--Footer-->
+<footer class="bg-dark text-light py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Company Info -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="brand-gradient brand-style mb-3">Furniture</h5>
+                <p class="mb-3">Transform your home with our premium collection of modern and classic furniture pieces. Quality craftsmanship meets timeless design.</p>
+                <div class="social-links">
+                    <a href="#" class="text-light me-3"><i class="bi bi-facebook fs-5"></i></a>
+                    <a href="#" class="text-light me-3"><i class="bi bi-twitter fs-5"></i></a>
+                    <a href="#" class="text-light me-3"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-light me-3"><i class="bi bi-linkedin fs-5"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="mb-3">Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="categeries.html" class="text-light text-decoration-none">Categories</a></li>
+                    <li class="mb-2"><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Categories -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="mb-3">Categories</h6>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="living.html" class="text-light text-decoration-none">Living Room</a></li>
+                    <li class="mb-2"><a href="bedroom.html" class="text-light text-decoration-none">Bedroom</a></li>
+                    <li class="mb-2"><a href="table.html" class="text-light text-decoration-none">Dining</a></li>
+                    <li class="mb-2"><a href="chairs.html" class="text-light text-decoration-none">Chairs</a></li>
+                    <li class="mb-2"><a href="sofas.html" class="text-light text-decoration-none">Sofas</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="col-lg-4 col-md-6">
+                <h6 class="mb-3">Contact Info</h6>
+                <div class="contact-info">
+                    <p class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Furniture Street, Design City, DC 12345</p>
+                    <p class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</p>
+                    <p class="mb-2"><i class="bi bi-envelope me-2"></i>info@furniture.com</p>
+                    <p class="mb-3"><i class="bi bi-clock me-2"></i>Mon - Sat: 9:00 AM - 8:00 PM</p>
+                </div>
+                <div class="newsletter">
+                    <h6 class="mb-2">Newsletter</h6>
+                    <div class="input-group input-group-sm">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4">
+        
+        <!-- Copyright -->
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">&copy; 2024 <strong>Furniture</strong>. All Rights Reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                <a href="#" class="text-light text-decoration-none">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--Footer End-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>    
+</body>
+</html>
